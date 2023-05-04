@@ -1,0 +1,1 @@
+本プロジェクトのWikiは [fy23-gw-gackathon/reportify-backend/wiki] に集約しています。
