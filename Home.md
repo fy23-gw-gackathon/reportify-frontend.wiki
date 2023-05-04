@@ -1,1 +1,1 @@
-本プロジェクトのWikiは [fy23-gw-gackathon/reportify-backend/wiki] に集約しています。
+本プロジェクトのWikiは [fy23-gw-gackathon/reportify-backend/wiki](https://github.com/fy23-gw-gackathon/reportify-backend/wiki) に集約しています。
